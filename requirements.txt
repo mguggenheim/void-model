@@ -51,7 +51,7 @@ beautifulsoup4==4.13.5
 
 # Misc
 func-timeout==4.3.5
-requests==2.32.5
+requests==2.33.0
 packaging==25.0
 
 # Optional: Gradio UI (only needed for app.py / demo)
